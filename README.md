@@ -2,6 +2,8 @@
 
 Cursor plugin for the hosted Otto connector and the 38 content skills.
 
+[Otto](https://ottowebmaster.com) · [Connect an agent](https://ottowebmaster.com/mcp) · [Claude setup](https://ottowebmaster.com/introduction/mcp/claude) · [ChatGPT setup](https://ottowebmaster.com/introduction/mcp/chatgpt) · [Cursor setup](https://ottowebmaster.com/introduction/mcp/cursor) · [Privacy](https://ottowebmaster.com/legal/privacy-policy) · [Terms](https://ottowebmaster.com/legal/terms)
+
 Search the Cursor Marketplace for Otto after the listing is approved, add this repo as a plugin, or paste the MCP URL `https://otto.islaintel.com/api/mcp`.
 
 Hub and the other clients: [ottowebmaster/otto](https://github.com/ottowebmaster/otto).
@@ -49,17 +51,15 @@ Hub and the other clients: [ottowebmaster/otto](https://github.com/ottowebmaster
 | `viral-reel-planner` | Plan a short-form video (Instagram Reel, YouTube Short; TikTok from what you paste) backwards from the one result you want, building the hook checklist from your own winners and losers pulled through the Otto MCP (skip rate, watch time, shares, saves) |
 | `weekly-social-review` | Weekly social media performance review across the platforms you choose (Instagram, Facebook, LinkedIn, YouTube), measured against your own baseline, ending in a short keep/change/test/stop plan for next week |
 
-The same 38 folders are in this repo under `skills/`. The skills-only pack, with the Claude installer, stays at [IslaIntel/otto-content-skills](https://github.com/IslaIntel/otto-content-skills).
+The same 38 folders are in this repo under `skills/`. The skills-only pack, with the Claude installer, stays at [ottowebmaster/otto-content-skills](https://github.com/ottowebmaster/otto-content-skills).
 
 ## Data
 
 This repo holds instructions and the address of Otto's MCP server. It has no tokens. When you use it, your agent sends the conversation to `https://otto.islaintel.com/api/mcp` over HTTPS, signed in as you.
 
-The plugin is free to install. It talks to the hosted Otto service at `https://otto.islaintel.com/api/mcp` (Starter or Pro).
+The plugin is free to install. It talks to the hosted [Otto](https://ottowebmaster.com) service (Starter or Pro). Setup for each agent is on [Connect an agent](https://ottowebmaster.com/mcp).
 
-Privacy: https://ottowebmaster.com/legal/privacy-policy
-Terms: https://ottowebmaster.com/legal/terms
-Support: otto@islaintel.com
+[Privacy](https://ottowebmaster.com/legal/privacy-policy) · [Terms](https://ottowebmaster.com/legal/terms) · Support: [otto@islaintel.com](mailto:otto@islaintel.com)
 
 Reviewers: use OAuth, sign in, pick the org, and approve as an admin. Then call a read such as `otto_health`. No password belongs in this repo. IslaIntel will provision the test org.
 
