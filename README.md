@@ -1,10 +1,10 @@
-# Otto for Cursor
+# Otto Webmaster for Cursor
 
 Cursor plugin for the hosted Otto connector and the 38 content skills.
 
 [Otto](https://ottowebmaster.com) · [Connect an agent](https://ottowebmaster.com/mcp) · [Claude setup](https://ottowebmaster.com/introduction/mcp/claude) · [ChatGPT setup](https://ottowebmaster.com/introduction/mcp/chatgpt) · [Cursor setup](https://ottowebmaster.com/introduction/mcp/cursor) · [Privacy](https://ottowebmaster.com/legal/privacy-policy) · [Terms](https://ottowebmaster.com/legal/terms)
 
-Search the Cursor Marketplace for Otto after the listing is approved, add this repo as a plugin, or paste the MCP URL `https://otto.islaintel.com/api/mcp`.
+Search the Cursor Marketplace for Otto Webmaster after the listing is approved, add this repo as a plugin, or paste the MCP URL `https://otto.islaintel.com/api/mcp`.
 
 Hub and the other clients: [ottowebmaster/otto](https://github.com/ottowebmaster/otto).
 
